@@ -123,7 +123,7 @@ const Hero = () => {
               View My Work
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>
-            <a href="/cv/Chathunika-Dayangani-CV.html" download="Chathunika-Dayangani-CV.html" className="glass-card px-8 py-4 text-white rounded-2xl hover:border-white/20 transition-all flex items-center justify-center font-semibold shadow-lg hover:shadow-xl hover:-translate-y-1">
+            <a href="/cv/Chathunika-Dayangani-CV.pdf" download="Chathunika-Dayangani-CV.pdf" className="glass-card px-8 py-4 text-white rounded-2xl hover:border-white/20 transition-all flex items-center justify-center font-semibold shadow-lg hover:shadow-xl hover:-translate-y-1">
               <Download className="mr-2 w-5 h-5" />
               Download CV
             </a>
